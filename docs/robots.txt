@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/cleaning-wajhat-zjaj-dubai-2/sitemap.xml
